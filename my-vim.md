@@ -6,7 +6,7 @@
 
 如果不需要重新编译YouCompleteMe, 执行脚本的时候输入参数 -v
 
-![我的vim](./vim.png)
+![我的vim](https://github.com/suAdminWen/ubuntu_auto_config/blob/master/auto_config_vim/vim.png)
 
 ## 自定义的快捷键
 
